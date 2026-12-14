@@ -1,0 +1,7 @@
+# One query per line. Lines starting with # are comments and are skipped.
+# These get tagged with category "custom" and merged with AI-generated queries.
+
+What is the best running shoe brand for marathon training?
+Is Nike better than Adidas for basketball shoes?
+Should I buy Nike or New Balance for everyday walking shoes?
+Where can I find sustainable athletic wear brands?
