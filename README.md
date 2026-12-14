@@ -30,8 +30,6 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Staging
-
 Configure environment variables and persistent storage for `data/`. Then build and start the frontend:
 
 ```bash
