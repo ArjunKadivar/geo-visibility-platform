@@ -1,0 +1,1379 @@
+{
+  "generated_at": "2026-10-21T11:13:55.488145",
+  "since": null,
+  "gaps_by_category": {
+    "discovery": [
+      {
+        "query": "How do I choose the right pair of running shoes?",
+        "provider": "openai",
+        "competitors_mentioned": [
+          "Adidas",
+          "Puma",
+          "Under Armour",
+          "Reebok",
+          "New Balance"
+        ]
+      },
+      {
+        "query": "What should I look for in a good pair of training shoes?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      }
+    ],
+    "problem_based": [
+      {
+        "query": "I'm experiencing discomfort while running; what should I do?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "My athletic shoes wear out too quickly; how can I make them last longer?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "I feel too hot during workouts; what type of clothing should I wear?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "I've been getting blisters from my shoes; what can I do to prevent that?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "My running shoes don\u2019t provide enough support; what should I consider when buying new ones?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "I want to improve my performance; what type of sports gear can help?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      }
+    ],
+    "real_paa": [
+      {
+        "query": "What are athletic shoes?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "What athletic shoes are recommended by podiatrists?",
+        "provider": "openai",
+        "competitors_mentioned": [
+          "Adidas",
+          "Puma",
+          "Under Armour",
+          "Reebok"
+        ]
+      },
+      {
+        "query": "What is considered sportswear?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "What sportswear is trending now?",
+        "provider": "openai",
+        "competitors_mentioned": [
+          "Adidas"
+        ]
+      },
+      {
+        "query": "Is running 30 minutes a day enough exercise?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "What is the 80% rule for running?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "What will running do to your body?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "What is the meaning of training?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Which is correct, training or trainning?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "What is the other word for training?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Is the spelling of training?",
+        "provider": "openai",
+        "competitors_mentioned": []
+      }
+    ],
+    "real_related": [
+      {
+        "query": "Women sportswear",
+        "provider": "openai",
+        "competitors_mentioned": [
+          "adidas"
+        ]
+      },
+      {
+        "query": "Runing or running",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Running benefits",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Running word",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Running in Hindi",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Training courses",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Training or trainning",
+        "provider": "openai",
+        "competitors_mentioned": []
+      },
+      {
+        "query": "Training in hrm",
+        "provider": "openai",
+        "competitors_mentioned": [
+          "Adidas",
+          "Puma",
+          "Under Armour",
+          "Reebok"
+        ]
+      },
+      {
+        "query": "Training in English",
+        "provider": "openai",
+        "competitors_mentioned": []
+      }
+    ]
+  },
+  "weak_mentions": [
+    {
+      "query": "Sportswear website",
+      "provider": "openai",
+      "position": 8,
+      "sentiment": "neutral"
+    }
+  ],
+  "citation_gaps": {
+    "footlocker.com": {
+      "count": 5,
+      "sample_queries": [
+        "What are the best athletic shoes for running?",
+        "Athletic shoes Women",
+        "Nike athletic shoes"
+      ]
+    },
+    "tomsguide.com": {
+      "count": 34,
+      "sample_queries": [
+        "What are the best athletic shoes for running?",
+        "Which is better for running, Puma or Nike?",
+        "I'm experiencing discomfort while running; what should I do?"
+      ]
+    },
+    "base.net": {
+      "count": 4,
+      "sample_queries": [
+        "What are the best athletic shoes for running?",
+        "What are the top 10 most popular shoes?",
+        "Running shoes"
+      ]
+    },
+    "innovasport.com": {
+      "count": 2,
+      "sample_queries": [
+        "What are the best athletic shoes for running?"
+      ]
+    },
+    "lukeslocker.com": {
+      "count": 3,
+      "sample_queries": [
+        "What are the best athletic shoes for running?",
+        "Athletic shoes Women"
+      ]
+    },
+    "rundeals.fr": {
+      "count": 2,
+      "sample_queries": [
+        "What are the best athletic shoes for running?"
+      ]
+    },
+    "niviasports.com.au": {
+      "count": 13,
+      "sample_queries": [
+        "Can you recommend some good sports gear for beginners?"
+      ]
+    },
+    "hanssports.com": {
+      "count": 2,
+      "sample_queries": [
+        "Can you recommend some good sports gear for beginners?"
+      ]
+    },
+    "chalktalksports.com": {
+      "count": 6,
+      "sample_queries": [
+        "Can you recommend some good sports gear for beginners?"
+      ]
+    },
+    "golfmonthly.com": {
+      "count": 2,
+      "sample_queries": [
+        "Can you recommend some good sports gear for beginners?",
+        "Athletic shoes Women"
+      ]
+    },
+    "nawawrestling.com": {
+      "count": 2,
+      "sample_queries": [
+        "Can you recommend some good sports gear for beginners?"
+      ]
+    },
+    "colortofabric.com": {
+      "count": 2,
+      "sample_queries": [
+        "What are the latest trends in athletic apparel?"
+      ]
+    },
+    "mcroons.com": {
+      "count": 2,
+      "sample_queries": [
+        "What are the latest trends in athletic apparel?"
+      ]
+    },
+    "fukigymwear.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the latest trends in athletic apparel?"
+      ]
+    },
+    "impressionsmagazine.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the latest trends in athletic apparel?"
+      ]
+    },
+    "whowhatwear.com": {
+      "count": 8,
+      "sample_queries": [
+        "What are the latest trends in athletic apparel?",
+        "Would it be beneficial to invest in Nike athletic wear for everyday use?",
+        "What sportswear is trending now?"
+      ]
+    },
+    "marieclaire.com": {
+      "count": 2,
+      "sample_queries": [
+        "What are the latest trends in athletic apparel?",
+        "What sportswear is trending now?"
+      ]
+    },
+    "health.clevelandclinic.org": {
+      "count": 9,
+      "sample_queries": [
+        "How do I choose the right pair of running shoes?",
+        "I'm experiencing discomfort while running; what should I do?",
+        "I've been getting blisters from my shoes; what can I do to prevent that?"
+      ]
+    },
+    "time.com": {
+      "count": 5,
+      "sample_queries": [
+        "How do I choose the right pair of running shoes?",
+        "Should I hire a personal trainer who uses Nike products?",
+        "I feel too hot during workouts; what type of clothing should I wear?"
+      ]
+    },
+    "youtube.com": {
+      "count": 13,
+      "sample_queries": [
+        "How do I choose the right pair of running shoes?",
+        "Which is better for running, Puma or Nike?",
+        "Are Reebok shoes better than Nike for cross-training?"
+      ]
+    },
+    "apartstyle.com": {
+      "count": 16,
+      "sample_queries": [
+        "How do Nike shoes compare to Adidas shoes?",
+        "Are Reebok shoes better than Nike for cross-training?",
+        "Should I choose Nike or Adidas for my sports gear needs?"
+      ]
+    },
+    "t3.com": {
+      "count": 2,
+      "sample_queries": [
+        "Which is better for running, Puma or Nike?",
+        "Are Reebok shoes better than Nike for cross-training?"
+      ]
+    },
+    "myshoesreview.com": {
+      "count": 1,
+      "sample_queries": [
+        "Which is better for running, Puma or Nike?"
+      ]
+    },
+    "stylesyrup.com": {
+      "count": 1,
+      "sample_queries": [
+        "Which is better for running, Puma or Nike?"
+      ]
+    },
+    "wearduke.com": {
+      "count": 1,
+      "sample_queries": [
+        "Which is better for running, Puma or Nike?"
+      ]
+    },
+    "difference.wiki": {
+      "count": 1,
+      "sample_queries": [
+        "What are the differences between Nike and Under Armour apparel?"
+      ]
+    },
+    "readysleek.com": {
+      "count": 7,
+      "sample_queries": [
+        "What are the differences between Nike and Under Armour apparel?",
+        "Which brand offers the best athletic gear, Nike or New Balance?"
+      ]
+    },
+    "perfectsizefinder.com": {
+      "count": 1,
+      "sample_queries": [
+        "Are Reebok shoes better than Nike for cross-training?"
+      ]
+    },
+    "tryreadable.ai": {
+      "count": 3,
+      "sample_queries": [
+        "Are Reebok shoes better than Nike for cross-training?"
+      ]
+    },
+    "hibbett.com": {
+      "count": 3,
+      "sample_queries": [
+        "Which brand offers the best athletic gear, Nike or New Balance?",
+        "I feel too hot during workouts; what type of clothing should I wear?"
+      ]
+    },
+    "gitnux.org": {
+      "count": 1,
+      "sample_queries": [
+        "Should I choose Nike or Adidas for my sports gear needs?"
+      ]
+    },
+    "askdifference.com": {
+      "count": 1,
+      "sample_queries": [
+        "Should I choose Nike or Adidas for my sports gear needs?"
+      ]
+    },
+    "elpais.com": {
+      "count": 1,
+      "sample_queries": [
+        "Should I choose Nike or Adidas for my sports gear needs?"
+      ]
+    },
+    "activecaliber.com": {
+      "count": 1,
+      "sample_queries": [
+        "Would it be beneficial to invest in Nike athletic wear for everyday use?"
+      ]
+    },
+    "fashion-men-magazine.com": {
+      "count": 1,
+      "sample_queries": [
+        "Would it be beneficial to invest in Nike athletic wear for everyday use?"
+      ]
+    },
+    "dxpprod.nsca.com": {
+      "count": 1,
+      "sample_queries": [
+        "Should I hire a personal trainer who uses Nike products?"
+      ]
+    },
+    "nasm.org": {
+      "count": 1,
+      "sample_queries": [
+        "Should I hire a personal trainer who uses Nike products?"
+      ]
+    },
+    "ncsf.org": {
+      "count": 1,
+      "sample_queries": [
+        "Should I hire a personal trainer who uses Nike products?"
+      ]
+    },
+    "healthline.com": {
+      "count": 14,
+      "sample_queries": [
+        "I'm experiencing discomfort while running; what should I do?",
+        "Is running 30 minutes a day enough exercise?",
+        "What will running do to your body?"
+      ]
+    },
+    "runnersblueprint.com": {
+      "count": 2,
+      "sample_queries": [
+        "I'm experiencing discomfort while running; what should I do?",
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "findyouredge.app": {
+      "count": 2,
+      "sample_queries": [
+        "My athletic shoes wear out too quickly; how can I make them last longer?"
+      ]
+    },
+    "verywellfit.com": {
+      "count": 1,
+      "sample_queries": [
+        "My athletic shoes wear out too quickly; how can I make them last longer?"
+      ]
+    },
+    "runningwarehouse.com.au": {
+      "count": 1,
+      "sample_queries": [
+        "My athletic shoes wear out too quickly; how can I make them last longer?"
+      ]
+    },
+    "atoms.com": {
+      "count": 2,
+      "sample_queries": [
+        "My athletic shoes wear out too quickly; how can I make them last longer?"
+      ]
+    },
+    "aapsm.org": {
+      "count": 1,
+      "sample_queries": [
+        "My athletic shoes wear out too quickly; how can I make them last longer?"
+      ]
+    },
+    "violatethedresscode.com": {
+      "count": 3,
+      "sample_queries": [
+        "I feel too hot during workouts; what type of clothing should I wear?"
+      ]
+    },
+    "gotapparel.com": {
+      "count": 1,
+      "sample_queries": [
+        "I feel too hot during workouts; what type of clothing should I wear?"
+      ]
+    },
+    "springbok.fit": {
+      "count": 3,
+      "sample_queries": [
+        "I feel too hot during workouts; what type of clothing should I wear?"
+      ]
+    },
+    "zappos.com": {
+      "count": 1,
+      "sample_queries": [
+        "I'm not sure what gear to use for cross-training; can you help?"
+      ]
+    },
+    "gq.com": {
+      "count": 2,
+      "sample_queries": [
+        "I'm not sure what gear to use for cross-training; can you help?"
+      ]
+    },
+    "underarmour.com.mx": {
+      "count": 1,
+      "sample_queries": [
+        "I'm not sure what gear to use for cross-training; can you help?"
+      ]
+    },
+    "fitandwell.com": {
+      "count": 2,
+      "sample_queries": [
+        "I'm not sure what gear to use for cross-training; can you help?"
+      ]
+    },
+    "gearjunkie.com": {
+      "count": 1,
+      "sample_queries": [
+        "I'm not sure what gear to use for cross-training; can you help?"
+      ]
+    },
+    "altitude-sports.com": {
+      "count": 1,
+      "sample_queries": [
+        "I'm not sure what gear to use for cross-training; can you help?"
+      ]
+    },
+    "ballstorm.com": {
+      "count": 3,
+      "sample_queries": [
+        "I'm not sure what gear to use for cross-training; can you help?"
+      ]
+    },
+    "bannerhealth.com": {
+      "count": 1,
+      "sample_queries": [
+        "I've been getting blisters from my shoes; what can I do to prevent that?"
+      ]
+    },
+    "aad.org": {
+      "count": 1,
+      "sample_queries": [
+        "I've been getting blisters from my shoes; what can I do to prevent that?"
+      ]
+    },
+    "rei.com": {
+      "count": 1,
+      "sample_queries": [
+        "I've been getting blisters from my shoes; what can I do to prevent that?"
+      ]
+    },
+    "doplnky-stravy.heureka.cz": {
+      "count": 1,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "alignathleticgear.com": {
+      "count": 1,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "kilogear.com": {
+      "count": 2,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "olijoy.com.au": {
+      "count": 1,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "fitnesshealth.co": {
+      "count": 1,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "joom.com": {
+      "count": 1,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "gymaccessoriesbd.com": {
+      "count": 1,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "gamegear1.com": {
+      "count": 1,
+      "sample_queries": [
+        "I want to improve my performance; what type of sports gear can help?"
+      ]
+    },
+    "en.wikipedia.org": {
+      "count": 8,
+      "sample_queries": [
+        "What are athletic shoes?",
+        "Nike athletic shoes",
+        "Athletic shoes brands"
+      ]
+    },
+    "extension.purdue.edu": {
+      "count": 1,
+      "sample_queries": [
+        "What are athletic shoes?"
+      ]
+    },
+    "nike.cl": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "globarank.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "en-sa.sssports.com": {
+      "count": 2,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?",
+        "Athletic shoes brands"
+      ]
+    },
+    "athletenetwork.net": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "sportscorner.qa": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "momoshop.com.tw": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "fleetfeet.com": {
+      "count": 2,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "999.md": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "newbalance.se": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "namibian.com.na": {
+      "count": 2,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?",
+        "Athletic shoes brands"
+      ]
+    },
+    "techradar.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "usa.mizuno.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "annarborrunningcompany.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "en-kw.sssports.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 running shoe brands?"
+      ]
+    },
+    "boutiquemarathon.com": {
+      "count": 1,
+      "sample_queries": [
+        "What athletic shoes are recommended by podiatrists?"
+      ]
+    },
+    "michiganfootdoctors.com": {
+      "count": 5,
+      "sample_queries": [
+        "What athletic shoes are recommended by podiatrists?"
+      ]
+    },
+    "trakshak.com": {
+      "count": 1,
+      "sample_queries": [
+        "What athletic shoes are recommended by podiatrists?"
+      ]
+    },
+    "instacart.com": {
+      "count": 1,
+      "sample_queries": [
+        "What athletic shoes are recommended by podiatrists?"
+      ]
+    },
+    "ahhcomfortshoes.com": {
+      "count": 1,
+      "sample_queries": [
+        "What athletic shoes are recommended by podiatrists?"
+      ]
+    },
+    "fit2run.com": {
+      "count": 1,
+      "sample_queries": [
+        "What athletic shoes are recommended by podiatrists?"
+      ]
+    },
+    "henryford.com": {
+      "count": 1,
+      "sample_queries": [
+        "What athletic shoes are recommended by podiatrists?"
+      ]
+    },
+    "nike.ae": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "alibaba.com": {
+      "count": 5,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "intersport.com.tr": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "wear.com.vn": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "adidas.ua": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "prm.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "b7rini-shop.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "nubiapage.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "jdsports.com": {
+      "count": 3,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?",
+        "Nike athletic shoes",
+        "Running shoes"
+      ]
+    },
+    "aminbike.co.il": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "shoestation.com": {
+      "count": 2,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "bushtukah.com": {
+      "count": 1,
+      "sample_queries": [
+        "What are the top 10 most popular shoes?"
+      ]
+    },
+    "roadrunnersports.com": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes Women"
+      ]
+    },
+    "365rider.com": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes Women"
+      ]
+    },
+    "heartbreak.run": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes Women"
+      ]
+    },
+    "womanandhome.com": {
+      "count": 2,
+      "sample_queries": [
+        "Athletic shoes Women",
+        "Women sportswear"
+      ]
+    },
+    "runnr.com.ph": {
+      "count": 1,
+      "sample_queries": [
+        "Nike athletic shoes"
+      ]
+    },
+    "nike.sa": {
+      "count": 1,
+      "sample_queries": [
+        "Nike athletic shoes"
+      ]
+    },
+    "thestreets.ie": {
+      "count": 1,
+      "sample_queries": [
+        "Nike athletic shoes"
+      ]
+    },
+    "skroutz.gr": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "indexbox.io": {
+      "count": 2,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "namshi.com": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "luckyfeetshoes.com": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "shoefleur.com": {
+      "count": 2,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "shoebrands.org": {
+      "count": 4,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "impuls.com.mx": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "reebok.sa": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "eg.gosportme.com": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "bayshoreshoppingcentre.com": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "zalando.es": {
+      "count": 1,
+      "sample_queries": [
+        "Athletic shoes brands"
+      ]
+    },
+    "rankingtour.com": {
+      "count": 3,
+      "sample_queries": [
+        "What are the top 3 sportswear brands?"
+      ]
+    },
+    "noworneversports.com": {
+      "count": 1,
+      "sample_queries": [
+        "What sportswear is trending now?"
+      ]
+    },
+    "hcsportswear.com": {
+      "count": 1,
+      "sample_queries": [
+        "What sportswear is trending now?"
+      ]
+    },
+    "shadecompass.com": {
+      "count": 1,
+      "sample_queries": [
+        "What sportswear is trending now?"
+      ]
+    },
+    "adidas.com": {
+      "count": 2,
+      "sample_queries": [
+        "Sportswear website",
+        "Women sportswear"
+      ]
+    },
+    "kappa.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "asrv.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "meatca.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "runyon.co": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "monarchsports.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "dtlr.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "summitsportswear.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "activeforall.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "saltum.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "takeonesportswear.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear website"
+      ]
+    },
+    "avm.gen.tr": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "yourtrulyfashion.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "sinaport.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "fashionbeans.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "mallofafrica.co.za": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "alltopeverything.com": {
+      "count": 2,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "underarmour.de": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "toplist.info": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "allthingsmalibu.com": {
+      "count": 1,
+      "sample_queries": [
+        "Sportswear brands"
+      ]
+    },
+    "womensbest.com": {
+      "count": 1,
+      "sample_queries": [
+        "Women sportswear"
+      ]
+    },
+    "bombshellsportswear.com": {
+      "count": 1,
+      "sample_queries": [
+        "Women sportswear"
+      ]
+    },
+    "discovermagazine.com": {
+      "count": 1,
+      "sample_queries": [
+        "Is running 30 minutes a day enough exercise?"
+      ]
+    },
+    "fitnessprogramer.com": {
+      "count": 3,
+      "sample_queries": [
+        "What is the 80% rule for running?"
+      ]
+    },
+    "miersports.com": {
+      "count": 1,
+      "sample_queries": [
+        "What is the 80% rule for running?"
+      ]
+    },
+    "webmd.com": {
+      "count": 4,
+      "sample_queries": [
+        "What will running do to your body?",
+        "Running benefits"
+      ]
+    },
+    "cigna.com": {
+      "count": 1,
+      "sample_queries": [
+        "What will running do to your body?"
+      ]
+    },
+    "whichiscorrect.com": {
+      "count": 1,
+      "sample_queries": [
+        "Runing or running"
+      ]
+    },
+    "medicinenet.com": {
+      "count": 1,
+      "sample_queries": [
+        "Runing or running"
+      ]
+    },
+    "running-point.de": {
+      "count": 1,
+      "sample_queries": [
+        "Running shoes"
+      ]
+    },
+    "ksa.gosportme.com": {
+      "count": 1,
+      "sample_queries": [
+        "Running shoes"
+      ]
+    },
+    "merriam-webster.com": {
+      "count": 3,
+      "sample_queries": [
+        "What is the meaning of training?",
+        "Which is correct, training or trainning?",
+        "Is the spelling of training?"
+      ]
+    },
+    "law.cornell.edu": {
+      "count": 1,
+      "sample_queries": [
+        "What is the meaning of training?"
+      ]
+    },
+    "collinsdictionary.com": {
+      "count": 1,
+      "sample_queries": [
+        "What is the meaning of training?"
+      ]
+    },
+    "vocabbliss.com": {
+      "count": 1,
+      "sample_queries": [
+        "Which is correct, training or trainning?"
+      ]
+    },
+    "cpr.heart.org": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "stepful.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "uscomplianceinstitute.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "hazmatstudent.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "epi-usainc.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "theknowledgeacademy.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "skillpath.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "amanet.org": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "pletraining.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "everycourse.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training courses"
+      ]
+    },
+    "business.gwu.edu": {
+      "count": 1,
+      "sample_queries": [
+        "Training in hrm"
+      ]
+    },
+    "stetson.edu": {
+      "count": 1,
+      "sample_queries": [
+        "Training in hrm"
+      ]
+    },
+    "fit.edu": {
+      "count": 1,
+      "sample_queries": [
+        "Training in hrm"
+      ]
+    },
+    "csudh.edu": {
+      "count": 1,
+      "sample_queries": [
+        "Training in hrm"
+      ]
+    },
+    "careertraining.snead.edu": {
+      "count": 1,
+      "sample_queries": [
+        "Training in hrm"
+      ]
+    },
+    "snhu.edu": {
+      "count": 1,
+      "sample_queries": [
+        "Training in hrm"
+      ]
+    },
+    "straighterline.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training in hrm"
+      ]
+    },
+    "thestephaneandre.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training app"
+      ]
+    },
+    "bicycling.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training app"
+      ]
+    },
+    "digitaltrends.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training app"
+      ]
+    },
+    "planningwithkids.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training app"
+      ]
+    },
+    "appstested.com": {
+      "count": 3,
+      "sample_queries": [
+        "Training app"
+      ]
+    },
+    "slashgear.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training app"
+      ]
+    },
+    "theshortcut.com": {
+      "count": 1,
+      "sample_queries": [
+        "Training app"
+      ]
+    },
+    "els.edu": {
+      "count": 2,
+      "sample_queries": [
+        "Training in English"
+      ]
+    },
+    "berlitz.com": {
+      "count": 2,
+      "sample_queries": [
+        "Training in English"
+      ]
+    },
+    "ala.edu": {
+      "count": 2,
+      "sample_queries": [
+        "Training in English"
+      ]
+    },
+    "talk.edu": {
+      "count": 2,
+      "sample_queries": [
+        "Training in English"
+      ]
+    },
+    "darcross.com": {
+      "count": 1,
+      "sample_queries": [
+        "Can you recommend some high-quality athletic apparel?"
+      ]
+    },
+    "thesportingroom.com": {
+      "count": 3,
+      "sample_queries": [
+        "Can you recommend some high-quality athletic apparel?"
+      ]
+    },
+    "elcorteingles.es": {
+      "count": 1,
+      "sample_queries": [
+        "Can you recommend some high-quality athletic apparel?"
+      ]
+    },
+    "lyst.co.uk": {
+      "count": 1,
+      "sample_queries": [
+        "Can you recommend some high-quality athletic apparel?"
+      ]
+    },
+    "underarmour.sa": {
+      "count": 1,
+      "sample_queries": [
+        "Can you recommend some high-quality athletic apparel?"
+      ]
+    },
+    "foundersclick.com": {
+      "count": 2,
+      "sample_queries": [
+        "Can you recommend some high-quality athletic apparel?"
+      ]
+    },
+    "cl.puma.com": {
+      "count": 1,
+      "sample_queries": [
+        "Can you recommend some high-quality athletic apparel?"
+      ]
+    }
+  },
+  "briefs": []
+}

@@ -1,0 +1,6716 @@
+{
+  "generated_at": "2026-10-21T11:12:48.563831",
+  "since": null,
+  "total_records": 63,
+  "entities": [
+    "Nike",
+    "Adidas",
+    "Asics",
+    "Dick's Sporting Goods",
+    "Finish Line",
+    "Foot Locker",
+    "Hoka",
+    "New Balance",
+    "Puma",
+    "Reebok",
+    "Under Armour",
+    "adidas"
+  ],
+  "overall_ranking": [
+    {
+      "entity": "Nike",
+      "score": 0.5556,
+      "owned": true,
+      "rank": 1
+    },
+    {
+      "entity": "Adidas",
+      "score": 0.4603,
+      "owned": false,
+      "rank": 2
+    },
+    {
+      "entity": "Puma",
+      "score": 0.3968,
+      "owned": false,
+      "rank": 3
+    },
+    {
+      "entity": "Under Armour",
+      "score": 0.3492,
+      "owned": false,
+      "rank": 4
+    },
+    {
+      "entity": "Reebok",
+      "score": 0.3333,
+      "owned": false,
+      "rank": 5
+    },
+    {
+      "entity": "New Balance",
+      "score": 0.1429,
+      "owned": false,
+      "rank": 6
+    },
+    {
+      "entity": "Asics",
+      "score": 0.0159,
+      "owned": false,
+      "rank": 7
+    },
+    {
+      "entity": "Dick's Sporting Goods",
+      "score": 0.0159,
+      "owned": false,
+      "rank": 8
+    },
+    {
+      "entity": "Finish Line",
+      "score": 0.0159,
+      "owned": false,
+      "rank": 9
+    },
+    {
+      "entity": "Foot Locker",
+      "score": 0.0159,
+      "owned": false,
+      "rank": 10
+    },
+    {
+      "entity": "Hoka",
+      "score": 0.0159,
+      "owned": false,
+      "rank": 11
+    },
+    {
+      "entity": "adidas",
+      "score": 0.0159,
+      "owned": false,
+      "rank": 12
+    }
+  ],
+  "topics": {
+    "discovery": {
+      "leader": "Nike",
+      "by_entity": {
+        "Nike": 0.75,
+        "Adidas": 0.625,
+        "Asics": 0.125,
+        "Dick's Sporting Goods": 0.0,
+        "Finish Line": 0.0,
+        "Foot Locker": 0.0,
+        "Hoka": 0.0,
+        "New Balance": 0.375,
+        "Puma": 0.75,
+        "Reebok": 0.375,
+        "Under Armour": 0.375,
+        "adidas": 0.0
+      },
+      "prompt_count": 7
+    },
+    "comparison": {
+      "leader": "Nike",
+      "by_entity": {
+        "Nike": 1.0,
+        "Adidas": 0.2,
+        "Asics": 0.0,
+        "Dick's Sporting Goods": 0.0,
+        "Finish Line": 0.0,
+        "Foot Locker": 0.0,
+        "Hoka": 0.0,
+        "New Balance": 0.2,
+        "Puma": 0.2,
+        "Reebok": 0.2,
+        "Under Armour": 0.2,
+        "adidas": 0.0
+      },
+      "prompt_count": 5
+    },
+    "transactional": {
+      "leader": "Nike",
+      "by_entity": {
+        "Nike": 1.0,
+        "Adidas": 0.8,
+        "Asics": 0.0,
+        "Dick's Sporting Goods": 0.0,
+        "Finish Line": 0.0,
+        "Foot Locker": 0.0,
+        "Hoka": 0.0,
+        "New Balance": 0.6,
+        "Puma": 0.6,
+        "Reebok": 0.6,
+        "Under Armour": 0.6,
+        "adidas": 0.0
+      },
+      "prompt_count": 5
+    },
+    "problem_based": {
+      "leader": "Nike",
+      "by_entity": {
+        "Nike": 0.25,
+        "Adidas": 0.125,
+        "Asics": 0.0,
+        "Dick's Sporting Goods": 0.0,
+        "Finish Line": 0.0,
+        "Foot Locker": 0.0,
+        "Hoka": 0.0,
+        "New Balance": 0.125,
+        "Puma": 0.125,
+        "Reebok": 0.25,
+        "Under Armour": 0.25,
+        "adidas": 0.0
+      },
+      "prompt_count": 8
+    },
+    "real_related": {
+      "leader": "Nike",
+      "by_entity": {
+        "Nike": 0.5909,
+        "Adidas": 0.5455,
+        "Asics": 0.0,
+        "Dick's Sporting Goods": 0.0455,
+        "Finish Line": 0.0455,
+        "Foot Locker": 0.0455,
+        "Hoka": 0.0455,
+        "New Balance": 0.0455,
+        "Puma": 0.5,
+        "Reebok": 0.4091,
+        "Under Armour": 0.4545,
+        "adidas": 0.0455
+      },
+      "prompt_count": 22
+    },
+    "real_paa": {
+      "leader": "Adidas",
+      "by_entity": {
+        "Nike": 0.2667,
+        "Adidas": 0.4,
+        "Asics": 0.0,
+        "Dick's Sporting Goods": 0.0,
+        "Finish Line": 0.0,
+        "Foot Locker": 0.0,
+        "Hoka": 0.0,
+        "New Balance": 0.0,
+        "Puma": 0.2,
+        "Reebok": 0.2,
+        "Under Armour": 0.2,
+        "adidas": 0.0
+      },
+      "prompt_count": 15
+    }
+  },
+  "citation_ranking": [
+    {
+      "domain": "tomsguide.com",
+      "count": 40,
+      "share": 0.0885,
+      "category": "Other",
+      "owned": false,
+      "rank": 1
+    },
+    {
+      "domain": "apartstyle.com",
+      "count": 16,
+      "share": 0.0354,
+      "category": "Other",
+      "owned": false,
+      "rank": 2
+    },
+    {
+      "domain": "youtube.com",
+      "count": 15,
+      "share": 0.0332,
+      "category": "Social",
+      "owned": false,
+      "rank": 3
+    },
+    {
+      "domain": "healthline.com",
+      "count": 14,
+      "share": 0.031,
+      "category": "Other",
+      "owned": false,
+      "rank": 4
+    },
+    {
+      "domain": "niviasports.com.au",
+      "count": 13,
+      "share": 0.0288,
+      "category": "Other",
+      "owned": false,
+      "rank": 5
+    },
+    {
+      "domain": "nike.com",
+      "count": 12,
+      "share": 0.0265,
+      "category": "Other",
+      "owned": false,
+      "rank": 6
+    },
+    {
+      "domain": "en.wikipedia.org",
+      "count": 11,
+      "share": 0.0243,
+      "category": "Other",
+      "owned": false,
+      "rank": 7
+    },
+    {
+      "domain": "health.clevelandclinic.org",
+      "count": 9,
+      "share": 0.0199,
+      "category": "Other",
+      "owned": false,
+      "rank": 8
+    },
+    {
+      "domain": "whowhatwear.com",
+      "count": 8,
+      "share": 0.0177,
+      "category": "Other",
+      "owned": false,
+      "rank": 9
+    },
+    {
+      "domain": "readysleek.com",
+      "count": 7,
+      "share": 0.0155,
+      "category": "Other",
+      "owned": false,
+      "rank": 10
+    },
+    {
+      "domain": "footlocker.com",
+      "count": 6,
+      "share": 0.0133,
+      "category": "Other",
+      "owned": false,
+      "rank": 11
+    },
+    {
+      "domain": "chalktalksports.com",
+      "count": 6,
+      "share": 0.0133,
+      "category": "Other",
+      "owned": false,
+      "rank": 12
+    },
+    {
+      "domain": "time.com",
+      "count": 6,
+      "share": 0.0133,
+      "category": "Other",
+      "owned": false,
+      "rank": 13
+    },
+    {
+      "domain": "t3.com",
+      "count": 5,
+      "share": 0.0111,
+      "category": "Other",
+      "owned": false,
+      "rank": 14
+    },
+    {
+      "domain": "jdsports.com",
+      "count": 5,
+      "share": 0.0111,
+      "category": "Other",
+      "owned": false,
+      "rank": 15
+    },
+    {
+      "domain": "michiganfootdoctors.com",
+      "count": 5,
+      "share": 0.0111,
+      "category": "Other",
+      "owned": false,
+      "rank": 16
+    },
+    {
+      "domain": "alibaba.com",
+      "count": 5,
+      "share": 0.0111,
+      "category": "Other",
+      "owned": false,
+      "rank": 17
+    },
+    {
+      "domain": "base.net",
+      "count": 4,
+      "share": 0.0088,
+      "category": "Other",
+      "owned": false,
+      "rank": 18
+    },
+    {
+      "domain": "outdoortrends.co",
+      "count": 4,
+      "share": 0.0088,
+      "category": "Other",
+      "owned": false,
+      "rank": 19
+    },
+    {
+      "domain": "rei.com",
+      "count": 4,
+      "share": 0.0088,
+      "category": "Other",
+      "owned": false,
+      "rank": 20
+    },
+    {
+      "domain": "nimora-shop.com",
+      "count": 4,
+      "share": 0.0088,
+      "category": "Other",
+      "owned": false,
+      "rank": 21
+    },
+    {
+      "domain": "shoebrands.org",
+      "count": 4,
+      "share": 0.0088,
+      "category": "Other",
+      "owned": false,
+      "rank": 22
+    },
+    {
+      "domain": "webmd.com",
+      "count": 4,
+      "share": 0.0088,
+      "category": "Other",
+      "owned": false,
+      "rank": 23
+    },
+    {
+      "domain": "lukeslocker.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 24
+    },
+    {
+      "domain": "golfmonthly.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 25
+    },
+    {
+      "domain": "tryreadable.ai",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 26
+    },
+    {
+      "domain": "hibbett.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 27
+    },
+    {
+      "domain": "runnr.com.ph",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 28
+    },
+    {
+      "domain": "violatethedresscode.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 29
+    },
+    {
+      "domain": "springbok.fit",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 30
+    },
+    {
+      "domain": "ballstorm.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 31
+    },
+    {
+      "domain": "rankingtour.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 32
+    },
+    {
+      "domain": "fitnessprogramer.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 33
+    },
+    {
+      "domain": "merriam-webster.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 34
+    },
+    {
+      "domain": "appstested.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 35
+    },
+    {
+      "domain": "thesportingroom.com",
+      "count": 3,
+      "share": 0.0066,
+      "category": "Other",
+      "owned": false,
+      "rank": 36
+    },
+    {
+      "domain": "innovasport.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 37
+    },
+    {
+      "domain": "rundeals.fr",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 38
+    },
+    {
+      "domain": "hanssports.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 39
+    },
+    {
+      "domain": "nawawrestling.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 40
+    },
+    {
+      "domain": "colortofabric.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 41
+    },
+    {
+      "domain": "mcroons.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 42
+    },
+    {
+      "domain": "marieclaire.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 43
+    },
+    {
+      "domain": "elpais.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 44
+    },
+    {
+      "domain": "runnersblueprint.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 45
+    },
+    {
+      "domain": "findyouredge.app",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 46
+    },
+    {
+      "domain": "atoms.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 47
+    },
+    {
+      "domain": "gq.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 48
+    },
+    {
+      "domain": "fitandwell.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 49
+    },
+    {
+      "domain": "athleteapparel.co.uk",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 50
+    },
+    {
+      "domain": "kilogear.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 51
+    },
+    {
+      "domain": "cyclingnews.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 52
+    },
+    {
+      "domain": "apnews.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 53
+    },
+    {
+      "domain": "about.nike.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 54
+    },
+    {
+      "domain": "en-sa.sssports.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 55
+    },
+    {
+      "domain": "fleetfeet.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 56
+    },
+    {
+      "domain": "namibian.com.na",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 57
+    },
+    {
+      "domain": "shoestation.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 58
+    },
+    {
+      "domain": "womanandhome.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 59
+    },
+    {
+      "domain": "indexbox.io",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 60
+    },
+    {
+      "domain": "shoefleur.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 61
+    },
+    {
+      "domain": "adidas.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 62
+    },
+    {
+      "domain": "alltopeverything.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 63
+    },
+    {
+      "domain": "els.edu",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Institution",
+      "owned": false,
+      "rank": 64
+    },
+    {
+      "domain": "berlitz.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 65
+    },
+    {
+      "domain": "ala.edu",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Institution",
+      "owned": false,
+      "rank": 66
+    },
+    {
+      "domain": "talk.edu",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Institution",
+      "owned": false,
+      "rank": 67
+    },
+    {
+      "domain": "foundersclick.com",
+      "count": 2,
+      "share": 0.0044,
+      "category": "Other",
+      "owned": false,
+      "rank": 68
+    },
+    {
+      "domain": "sportsshoes.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 69
+    },
+    {
+      "domain": "elverys.ie",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 70
+    },
+    {
+      "domain": "fukigymwear.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 71
+    },
+    {
+      "domain": "impressionsmagazine.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 72
+    },
+    {
+      "domain": "myshoesreview.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 73
+    },
+    {
+      "domain": "stylesyrup.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 74
+    },
+    {
+      "domain": "wearduke.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 75
+    },
+    {
+      "domain": "difference.wiki",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 76
+    },
+    {
+      "domain": "perfectsizefinder.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 77
+    },
+    {
+      "domain": "rundna.com.au",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 78
+    },
+    {
+      "domain": "momentum.com.tw",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 79
+    },
+    {
+      "domain": "gitnux.org",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 80
+    },
+    {
+      "domain": "askdifference.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 81
+    },
+    {
+      "domain": "activecaliber.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 82
+    },
+    {
+      "domain": "fashion-men-magazine.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 83
+    },
+    {
+      "domain": "dxpprod.nsca.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 84
+    },
+    {
+      "domain": "nasm.org",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 85
+    },
+    {
+      "domain": "ncsf.org",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 86
+    },
+    {
+      "domain": "verywellfit.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 87
+    },
+    {
+      "domain": "runningwarehouse.com.au",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 88
+    },
+    {
+      "domain": "aapsm.org",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 89
+    },
+    {
+      "domain": "gotapparel.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 90
+    },
+    {
+      "domain": "zappos.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 91
+    },
+    {
+      "domain": "underarmour.com.mx",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 92
+    },
+    {
+      "domain": "gearjunkie.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 93
+    },
+    {
+      "domain": "altitude-sports.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 94
+    },
+    {
+      "domain": "bannerhealth.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 95
+    },
+    {
+      "domain": "aad.org",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 96
+    },
+    {
+      "domain": "wellnessed.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 97
+    },
+    {
+      "domain": "doplnky-stravy.heureka.cz",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 98
+    },
+    {
+      "domain": "alignathleticgear.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 99
+    },
+    {
+      "domain": "olijoy.com.au",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 100
+    },
+    {
+      "domain": "fitnesshealth.co",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 101
+    },
+    {
+      "domain": "joom.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 102
+    },
+    {
+      "domain": "gymaccessoriesbd.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 103
+    },
+    {
+      "domain": "gamegear1.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 104
+    },
+    {
+      "domain": "golftown.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 105
+    },
+    {
+      "domain": "passasports.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 106
+    },
+    {
+      "domain": "wallpaper.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 107
+    },
+    {
+      "domain": "thehipstore.co.uk",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 108
+    },
+    {
+      "domain": "fourfourtwo.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 109
+    },
+    {
+      "domain": "extension.purdue.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 110
+    },
+    {
+      "domain": "nike.cl",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 111
+    },
+    {
+      "domain": "globarank.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 112
+    },
+    {
+      "domain": "athletenetwork.net",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 113
+    },
+    {
+      "domain": "sportscorner.qa",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 114
+    },
+    {
+      "domain": "momoshop.com.tw",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 115
+    },
+    {
+      "domain": "999.md",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 116
+    },
+    {
+      "domain": "newbalance.se",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 117
+    },
+    {
+      "domain": "techradar.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 118
+    },
+    {
+      "domain": "usa.mizuno.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 119
+    },
+    {
+      "domain": "annarborrunningcompany.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 120
+    },
+    {
+      "domain": "en-kw.sssports.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 121
+    },
+    {
+      "domain": "boutiquemarathon.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 122
+    },
+    {
+      "domain": "trakshak.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 123
+    },
+    {
+      "domain": "instacart.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 124
+    },
+    {
+      "domain": "ahhcomfortshoes.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 125
+    },
+    {
+      "domain": "fit2run.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 126
+    },
+    {
+      "domain": "henryford.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 127
+    },
+    {
+      "domain": "nike.ae",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 128
+    },
+    {
+      "domain": "intersport.com.tr",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 129
+    },
+    {
+      "domain": "wear.com.vn",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 130
+    },
+    {
+      "domain": "adidas.ua",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 131
+    },
+    {
+      "domain": "prm.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 132
+    },
+    {
+      "domain": "b7rini-shop.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 133
+    },
+    {
+      "domain": "nubiapage.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 134
+    },
+    {
+      "domain": "aminbike.co.il",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 135
+    },
+    {
+      "domain": "bushtukah.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 136
+    },
+    {
+      "domain": "roadrunnersports.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 137
+    },
+    {
+      "domain": "365rider.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 138
+    },
+    {
+      "domain": "heartbreak.run",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 139
+    },
+    {
+      "domain": "nike.sa",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 140
+    },
+    {
+      "domain": "thestreets.ie",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 141
+    },
+    {
+      "domain": "skroutz.gr",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 142
+    },
+    {
+      "domain": "namshi.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 143
+    },
+    {
+      "domain": "luckyfeetshoes.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 144
+    },
+    {
+      "domain": "impuls.com.mx",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 145
+    },
+    {
+      "domain": "reebok.sa",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 146
+    },
+    {
+      "domain": "eg.gosportme.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 147
+    },
+    {
+      "domain": "bayshoreshoppingcentre.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 148
+    },
+    {
+      "domain": "zalando.es",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 149
+    },
+    {
+      "domain": "noworneversports.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 150
+    },
+    {
+      "domain": "hcsportswear.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 151
+    },
+    {
+      "domain": "shadecompass.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 152
+    },
+    {
+      "domain": "kappa.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 153
+    },
+    {
+      "domain": "asrv.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 154
+    },
+    {
+      "domain": "meatca.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 155
+    },
+    {
+      "domain": "runyon.co",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 156
+    },
+    {
+      "domain": "monarchsports.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 157
+    },
+    {
+      "domain": "dtlr.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 158
+    },
+    {
+      "domain": "summitsportswear.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 159
+    },
+    {
+      "domain": "activeforall.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 160
+    },
+    {
+      "domain": "saltum.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 161
+    },
+    {
+      "domain": "takeonesportswear.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 162
+    },
+    {
+      "domain": "avm.gen.tr",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 163
+    },
+    {
+      "domain": "yourtrulyfashion.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 164
+    },
+    {
+      "domain": "sinaport.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 165
+    },
+    {
+      "domain": "fashionbeans.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 166
+    },
+    {
+      "domain": "mallofafrica.co.za",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 167
+    },
+    {
+      "domain": "underarmour.de",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 168
+    },
+    {
+      "domain": "toplist.info",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 169
+    },
+    {
+      "domain": "allthingsmalibu.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 170
+    },
+    {
+      "domain": "womensbest.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 171
+    },
+    {
+      "domain": "bombshellsportswear.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 172
+    },
+    {
+      "domain": "discovermagazine.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 173
+    },
+    {
+      "domain": "miersports.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 174
+    },
+    {
+      "domain": "cigna.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 175
+    },
+    {
+      "domain": "whichiscorrect.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 176
+    },
+    {
+      "domain": "medicinenet.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 177
+    },
+    {
+      "domain": "running-point.de",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 178
+    },
+    {
+      "domain": "ksa.gosportme.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 179
+    },
+    {
+      "domain": "law.cornell.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 180
+    },
+    {
+      "domain": "collinsdictionary.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 181
+    },
+    {
+      "domain": "vocabbliss.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 182
+    },
+    {
+      "domain": "cpr.heart.org",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 183
+    },
+    {
+      "domain": "stepful.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 184
+    },
+    {
+      "domain": "uscomplianceinstitute.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 185
+    },
+    {
+      "domain": "hazmatstudent.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 186
+    },
+    {
+      "domain": "epi-usainc.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 187
+    },
+    {
+      "domain": "theknowledgeacademy.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 188
+    },
+    {
+      "domain": "skillpath.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 189
+    },
+    {
+      "domain": "amanet.org",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 190
+    },
+    {
+      "domain": "pletraining.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 191
+    },
+    {
+      "domain": "everycourse.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 192
+    },
+    {
+      "domain": "business.gwu.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 193
+    },
+    {
+      "domain": "stetson.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 194
+    },
+    {
+      "domain": "fit.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 195
+    },
+    {
+      "domain": "csudh.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 196
+    },
+    {
+      "domain": "careertraining.snead.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 197
+    },
+    {
+      "domain": "snhu.edu",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Institution",
+      "owned": false,
+      "rank": 198
+    },
+    {
+      "domain": "straighterline.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 199
+    },
+    {
+      "domain": "thestephaneandre.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 200
+    },
+    {
+      "domain": "bicycling.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 201
+    },
+    {
+      "domain": "digitaltrends.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 202
+    },
+    {
+      "domain": "planningwithkids.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 203
+    },
+    {
+      "domain": "slashgear.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 204
+    },
+    {
+      "domain": "theshortcut.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 205
+    },
+    {
+      "domain": "darcross.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 206
+    },
+    {
+      "domain": "elcorteingles.es",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 207
+    },
+    {
+      "domain": "lyst.co.uk",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 208
+    },
+    {
+      "domain": "underarmour.sa",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 209
+    },
+    {
+      "domain": "cl.puma.com",
+      "count": 1,
+      "share": 0.0022,
+      "category": "Other",
+      "owned": false,
+      "rank": 210
+    }
+  ],
+  "citation_categories": {
+    "Other": 0.9358,
+    "Social": 0.0332,
+    "Institution": 0.031
+  },
+  "prompts_table": [
+    {
+      "topic": "comparison",
+      "prompt_count": 5,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.2,
+      "citation_share": 0.0,
+      "citation_rank": null
+    },
+    {
+      "topic": "transactional",
+      "prompt_count": 5,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2381,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null
+    },
+    {
+      "topic": "discovery",
+      "prompt_count": 7,
+      "visibility_score": 0.75,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2222,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null
+    },
+    {
+      "topic": "real_related",
+      "prompt_count": 22,
+      "visibility_score": 0.5909,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2131,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.6,
+      "citation_share": 0.0,
+      "citation_rank": null
+    },
+    {
+      "topic": "real_paa",
+      "prompt_count": 15,
+      "visibility_score": 0.2667,
+      "visibility_rank": 2,
+      "share_of_voice": 0.2105,
+      "share_of_voice_rank": 2,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null
+    },
+    {
+      "topic": "problem_based",
+      "prompt_count": 8,
+      "visibility_score": 0.25,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2222,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null
+    }
+  ],
+  "prompts": [
+    {
+      "prompt": "What are the best athletic shoes for running?",
+      "category": "discovery",
+      "execution_count": 2,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.3333,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Asics",
+          "score": 0.5,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "New Balance",
+          "score": 0.5,
+          "owned": false,
+          "rank": 4
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tomsguide.com",
+          "count": 10,
+          "share": 0.5,
+          "owned": false
+        },
+        {
+          "domain": "footlocker.com",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "base.net",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "innovasport.com",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "lukeslocker.com",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "rundeals.fr",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:15.298365+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Puma"
+          ],
+          "response": null,
+          "citation_count": 10
+        },
+        {
+          "date": "2026-07-24T06:58:51.141230+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Asics",
+            "New Balance",
+            "Puma"
+          ],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "Can you recommend some good sports gear for beginners?",
+      "category": "discovery",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.3333,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        }
+      ],
+      "citations": [
+        {
+          "domain": "niviasports.com.au",
+          "count": 13,
+          "share": 0.5417,
+          "owned": false
+        },
+        {
+          "domain": "chalktalksports.com",
+          "count": 6,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "hanssports.com",
+          "count": 2,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "nawawrestling.com",
+          "count": 2,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "golfmonthly.com",
+          "count": 1,
+          "share": 0.0417,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:58:52.549378+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma"
+          ],
+          "response": null,
+          "citation_count": 24
+        }
+      ]
+    },
+    {
+      "prompt": "What types of athletic clothing are best for warm weather?",
+      "category": "discovery",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.1667,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 6
+        }
+      ],
+      "citations": [
+        {
+          "domain": "outdoortrends.co",
+          "count": 4,
+          "share": 0.4444,
+          "owned": false
+        },
+        {
+          "domain": "nike.com",
+          "count": 2,
+          "share": 0.2222,
+          "owned": false
+        },
+        {
+          "domain": "sportsshoes.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        },
+        {
+          "domain": "time.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        },
+        {
+          "domain": "elverys.ie",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:58:54.029735+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "New Balance",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 9
+        }
+      ]
+    },
+    {
+      "prompt": "What are the latest trends in athletic apparel?",
+      "category": "discovery",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "colortofabric.com",
+          "count": 2,
+          "share": 0.2222,
+          "owned": false
+        },
+        {
+          "domain": "mcroons.com",
+          "count": 2,
+          "share": 0.2222,
+          "owned": false
+        },
+        {
+          "domain": "whowhatwear.com",
+          "count": 2,
+          "share": 0.2222,
+          "owned": false
+        },
+        {
+          "domain": "fukigymwear.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        },
+        {
+          "domain": "impressionsmagazine.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        },
+        {
+          "domain": "marieclaire.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:58:55.113742+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [
+            "Nike",
+            "Adidas"
+          ],
+          "response": null,
+          "citation_count": 9
+        }
+      ]
+    },
+    {
+      "prompt": "How do Nike shoes compare to Adidas shoes?",
+      "category": "comparison",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "apartstyle.com",
+          "count": 5,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:58:56.983766+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas"
+          ],
+          "response": null,
+          "citation_count": 5
+        }
+      ]
+    },
+    {
+      "prompt": "Which is better for running, Puma or Nike?",
+      "category": "comparison",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tomsguide.com",
+          "count": 2,
+          "share": 0.2857,
+          "owned": false
+        },
+        {
+          "domain": "t3.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "myshoesreview.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "stylesyrup.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "wearduke.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:58:57.964586+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Puma"
+          ],
+          "response": null,
+          "citation_count": 7
+        }
+      ]
+    },
+    {
+      "prompt": "What are the differences between Nike and Under Armour apparel?",
+      "category": "comparison",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "readysleek.com",
+          "count": 5,
+          "share": 0.8333,
+          "owned": false
+        },
+        {
+          "domain": "difference.wiki",
+          "count": 1,
+          "share": 0.1667,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:58:58.979138+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 6
+        }
+      ]
+    },
+    {
+      "prompt": "Are Reebok shoes better than Nike for cross-training?",
+      "category": "comparison",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 2.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tryreadable.ai",
+          "count": 3,
+          "share": 0.375,
+          "owned": false
+        },
+        {
+          "domain": "apartstyle.com",
+          "count": 2,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "perfectsizefinder.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "t3.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:00.041019+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 2,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Reebok"
+          ],
+          "response": null,
+          "citation_count": 8
+        }
+      ]
+    },
+    {
+      "prompt": "Which brand offers the best athletic gear, Nike or New Balance?",
+      "category": "comparison",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "readysleek.com",
+          "count": 2,
+          "share": 0.6667,
+          "owned": false
+        },
+        {
+          "domain": "hibbett.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:02.068395+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "New Balance"
+          ],
+          "response": null,
+          "citation_count": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Should I buy Nike running shoes for marathon training?",
+      "category": "transactional",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.1667,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 6
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tomsguide.com",
+          "count": 3,
+          "share": 0.3,
+          "owned": false
+        },
+        {
+          "domain": "nike.com",
+          "count": 2,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "jdsports.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "footlocker.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "runnr.com.ph",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "rundna.com.au",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "momentum.com.tw",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:03.232962+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "New Balance",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "Is it worth it to get Nike apparel for workouts?",
+      "category": "transactional",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.1667,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 6
+        }
+      ],
+      "citations": [
+        {
+          "domain": "nike.com",
+          "count": 2,
+          "share": 0.5,
+          "owned": false
+        },
+        {
+          "domain": "t3.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "tomsguide.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:04.498105+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "New Balance",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 4
+        }
+      ]
+    },
+    {
+      "prompt": "Should I choose Nike or Adidas for my sports gear needs?",
+      "category": "transactional",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "apartstyle.com",
+          "count": 9,
+          "share": 0.6923,
+          "owned": false
+        },
+        {
+          "domain": "gitnux.org",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        },
+        {
+          "domain": "askdifference.com",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        },
+        {
+          "domain": "elpais.com",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:05.645092+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas"
+          ],
+          "response": null,
+          "citation_count": 13
+        }
+      ]
+    },
+    {
+      "prompt": "Would it be beneficial to invest in Nike athletic wear for everyday use?",
+      "category": "transactional",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.1667,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 6
+        }
+      ],
+      "citations": [
+        {
+          "domain": "whowhatwear.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "activecaliber.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "fashion-men-magazine.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:06.650998+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "New Balance",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Should I hire a personal trainer who uses Nike products?",
+      "category": "transactional",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 1.0,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "time.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "dxpprod.nsca.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "nasm.org",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "ncsf.org",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:07.838935+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "neutral",
+          "mentions": [
+            "Nike"
+          ],
+          "response": null,
+          "citation_count": 4
+        }
+      ]
+    },
+    {
+      "prompt": "I'm not sure what gear to use for cross-training; can you help?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.3333,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        }
+      ],
+      "citations": [
+        {
+          "domain": "ballstorm.com",
+          "count": 3,
+          "share": 0.2308,
+          "owned": false
+        },
+        {
+          "domain": "tomsguide.com",
+          "count": 2,
+          "share": 0.1538,
+          "owned": false
+        },
+        {
+          "domain": "gq.com",
+          "count": 2,
+          "share": 0.1538,
+          "owned": false
+        },
+        {
+          "domain": "fitandwell.com",
+          "count": 2,
+          "share": 0.1538,
+          "owned": false
+        },
+        {
+          "domain": "zappos.com",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        },
+        {
+          "domain": "underarmour.com.mx",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        },
+        {
+          "domain": "gearjunkie.com",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        },
+        {
+          "domain": "altitude-sports.com",
+          "count": 1,
+          "share": 0.0769,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:12.220943+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 13
+        }
+      ]
+    },
+    {
+      "prompt": "I'm struggling to find clothes that fit well for my workouts; what should I look for?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.1667,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 6
+        }
+      ],
+      "citations": [
+        {
+          "domain": "nimora-shop.com",
+          "count": 4,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "rei.com",
+          "count": 3,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "athleteapparel.co.uk",
+          "count": 2,
+          "share": 0.1667,
+          "owned": false
+        },
+        {
+          "domain": "nike.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "wellnessed.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:16.038021+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "New Balance",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 12
+        }
+      ]
+    },
+    {
+      "prompt": "Nike shoes",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "nike.com",
+          "count": 3,
+          "share": 0.2727,
+          "owned": false
+        },
+        {
+          "domain": "tomsguide.com",
+          "count": 2,
+          "share": 0.1818,
+          "owned": false
+        },
+        {
+          "domain": "jdsports.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "runnr.com.ph",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "golftown.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "golfmonthly.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "passasports.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "t3.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:31.829249+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 11
+        }
+      ]
+    },
+    {
+      "prompt": "Nike USA",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "en.wikipedia.org",
+          "count": 2,
+          "share": 0.2857,
+          "owned": false
+        },
+        {
+          "domain": "cyclingnews.com",
+          "count": 2,
+          "share": 0.2857,
+          "owned": false
+        },
+        {
+          "domain": "apnews.com",
+          "count": 2,
+          "share": 0.2857,
+          "owned": false
+        },
+        {
+          "domain": "about.nike.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:33.370441+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 7
+        }
+      ]
+    },
+    {
+      "prompt": "Nike company",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.3333,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Hoka",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        }
+      ],
+      "citations": [
+        {
+          "domain": "en.wikipedia.org",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "about.nike.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "elpais.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "wallpaper.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:34.507068+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Hoka",
+            "New Balance"
+          ],
+          "response": null,
+          "citation_count": 5
+        }
+      ]
+    },
+    {
+      "prompt": "Nike uk",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "nike.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "thehipstore.co.uk",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "t3.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "fourfourtwo.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:35.665009+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 4
+        }
+      ]
+    },
+    {
+      "prompt": "Nike near me",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.25,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Dick's Sporting Goods",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Finish Line",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Foot Locker",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        }
+      ],
+      "citations": [
+        {
+          "domain": "nike.com",
+          "count": 1,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:36.954039+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Dick's Sporting Goods",
+            "Finish Line",
+            "Foot Locker"
+          ],
+          "response": null,
+          "citation_count": 1
+        }
+      ]
+    },
+    {
+      "prompt": "What are the top 10 running shoe brands?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tomsguide.com",
+          "count": 4,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "fleetfeet.com",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "nike.cl",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "globarank.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "en-sa.sssports.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "athletenetwork.net",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "sportscorner.qa",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "momoshop.com.tw",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "999.md",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "newbalance.se",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "namibian.com.na",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "techradar.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "usa.mizuno.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "annarborrunningcompany.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "runnersblueprint.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "en-kw.sssports.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:39.037913+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas"
+          ],
+          "response": null,
+          "citation_count": 20
+        }
+      ]
+    },
+    {
+      "prompt": "What are the top 10 most popular shoes?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "alibaba.com",
+          "count": 5,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "tomsguide.com",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "shoestation.com",
+          "count": 2,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "nike.ae",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "intersport.com.tr",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "wear.com.vn",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "adidas.ua",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "prm.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "b7rini-shop.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "nubiapage.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "jdsports.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "base.net",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "aminbike.co.il",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        },
+        {
+          "domain": "bushtukah.com",
+          "count": 1,
+          "share": 0.05,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:41.306658+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 20
+        }
+      ]
+    },
+    {
+      "prompt": "Athletic shoes Women",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.3333,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tomsguide.com",
+          "count": 5,
+          "share": 0.4167,
+          "owned": false
+        },
+        {
+          "domain": "footlocker.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "lukeslocker.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "roadrunnersports.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "365rider.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "heartbreak.run",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "womanandhome.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        },
+        {
+          "domain": "golfmonthly.com",
+          "count": 1,
+          "share": 0.0833,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:42.524987+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma"
+          ],
+          "response": null,
+          "citation_count": 12
+        }
+      ]
+    },
+    {
+      "prompt": "Nike athletic shoes",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tomsguide.com",
+          "count": 3,
+          "share": 0.3,
+          "owned": false
+        },
+        {
+          "domain": "en.wikipedia.org",
+          "count": 2,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "runnr.com.ph",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "footlocker.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "jdsports.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "nike.sa",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "thestreets.ie",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:43.617134+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "Athletic shoes brands",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "shoebrands.org",
+          "count": 4,
+          "share": 0.2105,
+          "owned": false
+        },
+        {
+          "domain": "indexbox.io",
+          "count": 2,
+          "share": 0.1053,
+          "owned": false
+        },
+        {
+          "domain": "shoefleur.com",
+          "count": 2,
+          "share": 0.1053,
+          "owned": false
+        },
+        {
+          "domain": "skroutz.gr",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "namshi.com",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "luckyfeetshoes.com",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "en-sa.sssports.com",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "impuls.com.mx",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "reebok.sa",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "eg.gosportme.com",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "bayshoreshoppingcentre.com",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "namibian.com.na",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "en.wikipedia.org",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        },
+        {
+          "domain": "zalando.es",
+          "count": 1,
+          "share": 0.0526,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:44.679155+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 19
+        }
+      ]
+    },
+    {
+      "prompt": "What is an example of a sportswear?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "en.wikipedia.org",
+          "count": 1,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:46.560647+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 1
+        }
+      ]
+    },
+    {
+      "prompt": "What are the top 3 sportswear brands?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "rankingtour.com",
+          "count": 3,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:47.724678+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas"
+          ],
+          "response": null,
+          "citation_count": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Sportswear website",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.5,
+      "share_of_voice_rank": 1,
+      "avg_position": 8.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "adidas.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "kappa.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "asrv.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "meatca.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "runyon.co",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "monarchsports.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "dtlr.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "summitsportswear.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "activeforall.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "saltum.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "takeonesportswear.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:50.224903+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 8,
+          "sentiment": "neutral",
+          "mentions": [
+            "Nike",
+            "Adidas"
+          ],
+          "response": null,
+          "citation_count": 11
+        }
+      ]
+    },
+    {
+      "prompt": "Sportswear brands",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.25,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        }
+      ],
+      "citations": [
+        {
+          "domain": "alltopeverything.com",
+          "count": 2,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "avm.gen.tr",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "yourtrulyfashion.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "sinaport.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "fashionbeans.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "mallofafrica.co.za",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "underarmour.de",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "toplist.info",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "allthingsmalibu.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:52.084012+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "Sportswear login",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:53.338775+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "neutral",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 0
+        }
+      ]
+    },
+    {
+      "prompt": "Running shoes",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 2.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "tomsguide.com",
+          "count": 5,
+          "share": 0.5,
+          "owned": false
+        },
+        {
+          "domain": "base.net",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "jdsports.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "running-point.de",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "footlocker.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "ksa.gosportme.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:59.686496+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 2,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "Training app",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "appstested.com",
+          "count": 3,
+          "share": 0.3,
+          "owned": false
+        },
+        {
+          "domain": "thestephaneandre.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "healthline.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "bicycling.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "digitaltrends.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "planningwithkids.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "slashgear.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "theshortcut.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:12.887928+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "Can you recommend some high-quality athletic apparel?",
+      "category": "discovery",
+      "execution_count": 1,
+      "visibility_score": 1.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.2,
+      "share_of_voice_rank": 1,
+      "avg_position": 1.0,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 1.0,
+          "owned": true,
+          "rank": 1
+        },
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "thesportingroom.com",
+          "count": 3,
+          "share": 0.3,
+          "owned": false
+        },
+        {
+          "domain": "foundersclick.com",
+          "count": 2,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "darcross.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "elcorteingles.es",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "lyst.co.uk",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "underarmour.sa",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "cl.puma.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:17.120995+00:00",
+          "provider": "openai",
+          "mentioned": true,
+          "position": 1,
+          "sentiment": "positive",
+          "mentions": [
+            "Nike",
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "How do I choose the right pair of running shoes?",
+      "category": "discovery",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 6,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 6,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 1
+        },
+        {
+          "entity": "New Balance",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 5
+        },
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 6
+        }
+      ],
+      "citations": [
+        {
+          "domain": "health.clevelandclinic.org",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "time.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:58:55.971825+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [
+            "Adidas",
+            "New Balance",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 3
+        }
+      ]
+    },
+    {
+      "prompt": "I'm experiencing discomfort while running; what should I do?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "healthline.com",
+          "count": 2,
+          "share": 0.4,
+          "owned": false
+        },
+        {
+          "domain": "runnersblueprint.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "health.clevelandclinic.org",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "tomsguide.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:08.990036+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 5
+        }
+      ]
+    },
+    {
+      "prompt": "My athletic shoes wear out too quickly; how can I make them last longer?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "findyouredge.app",
+          "count": 2,
+          "share": 0.2857,
+          "owned": false
+        },
+        {
+          "domain": "atoms.com",
+          "count": 2,
+          "share": 0.2857,
+          "owned": false
+        },
+        {
+          "domain": "verywellfit.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "runningwarehouse.com.au",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "aapsm.org",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:09.961500+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 7
+        }
+      ]
+    },
+    {
+      "prompt": "I feel too hot during workouts; what type of clothing should I wear?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "violatethedresscode.com",
+          "count": 3,
+          "share": 0.3,
+          "owned": false
+        },
+        {
+          "domain": "springbok.fit",
+          "count": 3,
+          "share": 0.3,
+          "owned": false
+        },
+        {
+          "domain": "hibbett.com",
+          "count": 2,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "gotapparel.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "time.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:11.037019+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "I've been getting blisters from my shoes; what can I do to prevent that?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "health.clevelandclinic.org",
+          "count": 3,
+          "share": 0.375,
+          "owned": false
+        },
+        {
+          "domain": "bannerhealth.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "time.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "aad.org",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "rei.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:13.677712+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 8
+        }
+      ]
+    },
+    {
+      "prompt": "My running shoes don\u2019t provide enough support; what should I consider when buying new ones?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "health.clevelandclinic.org",
+          "count": 3,
+          "share": 0.75,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.25,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:14.921665+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 4
+        }
+      ]
+    },
+    {
+      "prompt": "I want to improve my performance; what type of sports gear can help?",
+      "category": "problem_based",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "kilogear.com",
+          "count": 2,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "doplnky-stravy.heureka.cz",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "alignathleticgear.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "olijoy.com.au",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "fitnesshealth.co",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "joom.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "time.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "gymaccessoriesbd.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "gamegear1.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T06:59:17.570857+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "What are athletic shoes?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "en.wikipedia.org",
+          "count": 1,
+          "share": 0.5,
+          "owned": false
+        },
+        {
+          "domain": "extension.purdue.edu",
+          "count": 1,
+          "share": 0.5,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:38.049684+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 2
+        }
+      ]
+    },
+    {
+      "prompt": "What athletic shoes are recommended by podiatrists?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 5,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 5,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 1
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "michiganfootdoctors.com",
+          "count": 5,
+          "share": 0.4545,
+          "owned": false
+        },
+        {
+          "domain": "boutiquemarathon.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "trakshak.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "instacart.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "ahhcomfortshoes.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "fit2run.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        },
+        {
+          "domain": "henryford.com",
+          "count": 1,
+          "share": 0.0909,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:40.242415+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 11
+        }
+      ]
+    },
+    {
+      "prompt": "What is considered sportswear?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "en.wikipedia.org",
+          "count": 3,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:45.651849+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 3
+        }
+      ]
+    },
+    {
+      "prompt": "What sportswear is trending now?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 2,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 2,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 1
+        },
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "whowhatwear.com",
+          "count": 4,
+          "share": 0.5,
+          "owned": false
+        },
+        {
+          "domain": "noworneversports.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "hcsportswear.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "shadecompass.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        },
+        {
+          "domain": "marieclaire.com",
+          "count": 1,
+          "share": 0.125,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:48.770124+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [
+            "Adidas"
+          ],
+          "response": null,
+          "citation_count": 8
+        }
+      ]
+    },
+    {
+      "prompt": "Women sportswear",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 2,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 2,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 1
+        },
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 2
+        }
+      ],
+      "citations": [
+        {
+          "domain": "adidas.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "womensbest.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "bombshellsportswear.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "womanandhome.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "whowhatwear.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:54.812504+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [
+            "adidas"
+          ],
+          "response": null,
+          "citation_count": 5
+        }
+      ]
+    },
+    {
+      "prompt": "Is running 30 minutes a day enough exercise?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "discovermagazine.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "healthline.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:55.909901+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 3
+        }
+      ]
+    },
+    {
+      "prompt": "What is the 80% rule for running?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "fitnessprogramer.com",
+          "count": 3,
+          "share": 0.6,
+          "owned": false
+        },
+        {
+          "domain": "miersports.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.2,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:56.803969+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 5
+        }
+      ]
+    },
+    {
+      "prompt": "What will running do to your body?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "healthline.com",
+          "count": 5,
+          "share": 0.5556,
+          "owned": false
+        },
+        {
+          "domain": "webmd.com",
+          "count": 2,
+          "share": 0.2222,
+          "owned": false
+        },
+        {
+          "domain": "cigna.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:57.715287+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 9
+        }
+      ]
+    },
+    {
+      "prompt": "Runing or running",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "whichiscorrect.com",
+          "count": 1,
+          "share": 0.5,
+          "owned": false
+        },
+        {
+          "domain": "medicinenet.com",
+          "count": 1,
+          "share": 0.5,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:03:58.709312+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 2
+        }
+      ]
+    },
+    {
+      "prompt": "Running benefits",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "healthline.com",
+          "count": 5,
+          "share": 0.5556,
+          "owned": false
+        },
+        {
+          "domain": "webmd.com",
+          "count": 2,
+          "share": 0.2222,
+          "owned": false
+        },
+        {
+          "domain": "health.clevelandclinic.org",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        },
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 0.1111,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:00.977464+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 9
+        }
+      ]
+    },
+    {
+      "prompt": "Running word",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:02.046616+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Running in Hindi",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:03.473983+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 1
+        }
+      ]
+    },
+    {
+      "prompt": "What is the meaning of training?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "merriam-webster.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "law.cornell.edu",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        },
+        {
+          "domain": "collinsdictionary.com",
+          "count": 1,
+          "share": 0.3333,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:04.557935+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 3
+        }
+      ]
+    },
+    {
+      "prompt": "Which is correct, training or trainning?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "merriam-webster.com",
+          "count": 1,
+          "share": 0.5,
+          "owned": false
+        },
+        {
+          "domain": "vocabbliss.com",
+          "count": 1,
+          "share": 0.5,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:05.480653+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 2
+        }
+      ]
+    },
+    {
+      "prompt": "What is the other word for training?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:06.441953+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 0
+        }
+      ]
+    },
+    {
+      "prompt": "Is the spelling of training?",
+      "category": "real_paa",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "merriam-webster.com",
+          "count": 1,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:07.416202+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Training courses",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "cpr.heart.org",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "stepful.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "uscomplianceinstitute.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "hazmatstudent.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "epi-usainc.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "theknowledgeacademy.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "skillpath.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "amanet.org",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "pletraining.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        },
+        {
+          "domain": "everycourse.com",
+          "count": 1,
+          "share": 0.1,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:09.613959+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 10
+        }
+      ]
+    },
+    {
+      "prompt": "Training or trainning",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:10.508316+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 0
+        }
+      ]
+    },
+    {
+      "prompt": "Training in hrm",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 5,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 5,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Adidas",
+          "score": 1.0,
+          "owned": false,
+          "rank": 1
+        },
+        {
+          "entity": "Puma",
+          "score": 1.0,
+          "owned": false,
+          "rank": 2
+        },
+        {
+          "entity": "Reebok",
+          "score": 1.0,
+          "owned": false,
+          "rank": 3
+        },
+        {
+          "entity": "Under Armour",
+          "score": 1.0,
+          "owned": false,
+          "rank": 4
+        },
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 5
+        }
+      ],
+      "citations": [
+        {
+          "domain": "business.gwu.edu",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "stetson.edu",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "fit.edu",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "csudh.edu",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "careertraining.snead.edu",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "snhu.edu",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        },
+        {
+          "domain": "straighterline.com",
+          "count": 1,
+          "share": 0.1429,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:11.615737+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [
+            "Adidas",
+            "Puma",
+            "Reebok",
+            "Under Armour"
+          ],
+          "response": null,
+          "citation_count": 7
+        }
+      ]
+    },
+    {
+      "prompt": "Training in English",
+      "category": "real_related",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "els.edu",
+          "count": 2,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "berlitz.com",
+          "count": 2,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "ala.edu",
+          "count": 2,
+          "share": 0.25,
+          "owned": false
+        },
+        {
+          "domain": "talk.edu",
+          "count": 2,
+          "share": 0.25,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:14.109480+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 8
+        }
+      ]
+    },
+    {
+      "prompt": "What should I look for in a good pair of training shoes?",
+      "category": "discovery",
+      "execution_count": 1,
+      "visibility_score": 0.0,
+      "visibility_rank": 1,
+      "share_of_voice": 0.0,
+      "share_of_voice_rank": 1,
+      "avg_position": null,
+      "citation_share": 0.0,
+      "citation_rank": null,
+      "ranking": [
+        {
+          "entity": "Nike",
+          "score": 0.0,
+          "owned": true,
+          "rank": 1
+        }
+      ],
+      "citations": [
+        {
+          "domain": "youtube.com",
+          "count": 1,
+          "share": 1.0,
+          "owned": false
+        }
+      ],
+      "executions": [
+        {
+          "date": "2026-07-24T07:04:16.185461+00:00",
+          "provider": "openai",
+          "mentioned": false,
+          "position": null,
+          "sentiment": "neutral",
+          "mentions": [],
+          "response": null,
+          "citation_count": 1
+        }
+      ]
+    }
+  ]
+}

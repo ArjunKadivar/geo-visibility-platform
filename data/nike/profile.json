@@ -1,0 +1,235 @@
+{
+  "profile": {
+    "brand_name": "Nike",
+    "aliases": [
+      "Nike India",
+      "Nike, Inc."
+    ],
+    "industry": "Sportswear & Apparel",
+    "products_services": [
+      "Athletic Shoes",
+      "Sneakers",
+      "Sportswear",
+      "Activewear",
+      "Athletic Equipment"
+    ],
+    "likely_competitors": [
+      "Adidas",
+      "Puma",
+      "Under Armour",
+      "New Balance",
+      "Reebok"
+    ],
+    "seed_keywords": [
+      "Nike shoes",
+      "Nike sneakers",
+      "running shoes",
+      "activewear",
+      "Air Jordan",
+      "Air Max"
+    ],
+    "url": "https://www.nike.in/"
+  },
+  "queries": [
+    {
+      "text": "What is the hottest Nike shoe right now?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Where's the cheapest place to buy Nikes?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "What are the top 10 Nike shoes?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "What are expensive Nike shoes?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Nike Shoes Air Max",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Nike shoes Women",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Nike shoes original",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Nike shoes boys",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Nike sneakers Women",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Nike sneakers Running",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Nike sneakers App",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Which type of shoes is best for running?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Which running shoes are the best?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "What is the top 10 shoe brand?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Running Shoes male",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Running shoes dubai",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Running Shoes for Men UAE",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "What exactly is activewear?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "What are the top 10 activewear brands?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "What is Gen Z wearing to work out?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Where can I get good quality activewear?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Activewear Definition",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Activewear men",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Activewear 437",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Activewear women dress",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Activewear incontinence",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "What Jordans cost $100,000?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Why are Jordans so cheap now?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Do Nike still own Jordan?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "What is Air Jordan worth today?",
+      "category": "real_paa",
+      "source": "real_paa"
+    },
+    {
+      "text": "Air Jordan 1",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "Air Jordan Flight",
+      "category": "real_related",
+      "source": "real_related"
+    },
+    {
+      "text": "What should I look for when buying my first pair of marathon running shoes?",
+      "category": "discovery",
+      "source": "synthetic"
+    },
+    {
+      "text": "What's the difference between activewear and athleisure, and can I wear activewear to a casual dinner?",
+      "category": "discovery",
+      "source": "synthetic"
+    },
+    {
+      "text": "I'm starting to lift weights at the gym. Do I need flat shoes or cushioned running shoes?",
+      "category": "discovery",
+      "source": "synthetic"
+    },
+    {
+      "text": "What are some of the most iconic sneaker designs in history and why did they become so popular?",
+      "category": "discovery",
+      "source": "synthetic"
+    },
+    {
+      "text": "Can you suggest a good workout outfit material that doesn't show sweat patches?",
+      "category": "discovery",
+      "source": "synthetic"
+    },
+    {
+      "text": "What kind of athletic gear do I need if I want to start trail running in wet weather?",
+      "category": "discovery",
+      "source": "synthetic"
+    },
+    {
+      "text": "How do I choose the right sports bra for high-impact workouts like HIIT?",
+      "category": "discovery",
+      "source": "synthetic"
+    },
+    {
+      "text": "Should I get Nike running shoes or go with Adidas? Which brand has better cushioning for daily road runs?",
+      "category": "comparison",
+      "source": "synthetic"
+    }
+  ]
+}
